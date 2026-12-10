@@ -1,0 +1,6 @@
+torch
+transformers
+langchain-core
+fastapi
+uvicorn
+pydantic
